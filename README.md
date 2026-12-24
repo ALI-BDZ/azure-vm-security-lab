@@ -50,7 +50,3 @@ The virtual machine, public IP and attached disk bill while they exist. Delete t
 - The create form shows `Ubuntu Server 24.04 LTS - x64 Gen2`, size `Standard_D2s_v3`, region France Central, resource group `vnet-startup`, and SSH public key authentication.
 - The screenshots show the resource names I used (`1st-vm` and the `/mnt/mondisque` mount point); the README keeps those names so the commands match the screenshots.
 - An instructor-provided PDF that was uploaded with the original commit was removed. The steps above come from the screenshots and my own notes.
-
-## License
-
-MIT. See `LICENSE`.
